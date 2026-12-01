@@ -15,7 +15,7 @@ The widget fetches the cart linked to an order and shows:
 
 Compatible with Medusa >=2.12.0 and <3.0.0.
 
-Verified locally with Medusa v2.12.4.
+Verified with Medusa v2.12.4 and v2.21.2.
 
 ## Requirements
 
